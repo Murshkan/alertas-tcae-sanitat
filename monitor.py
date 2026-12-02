@@ -220,6 +220,7 @@ def revisar_dogv(fecha_iso, vistos):
 
 
 def revisar_sindicatos(vistos):
+    return []
     resultados = []
 
     for nombre, feed_url in FEEDS_SINDICATOS.items():
